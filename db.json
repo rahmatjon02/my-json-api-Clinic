@@ -1,0 +1,1529 @@
+{
+  "users": [
+    {
+      "id": "12",
+      "userName": "user1",
+      "password": "123456",
+      "name": "Tom John",
+      "phoneNumber": "992948773399",
+      "bio": "",
+      "image": "",
+      "role": "user"
+    },
+    {
+      "id": "13",
+      "userName": "islom",
+      "password": "123123",
+      "name": "Ислом",
+      "phoneNumber": "987654321",
+      "bio": "",
+      "image": "",
+      "role": "user"
+    },
+    {
+      "id": "c940",
+      "userName": "tom11",
+      "password": "123123",
+      "name": "tom john",
+      "phoneNumber": "987654321",
+      "bio": "",
+      "image": "",
+      "role": "user"
+    },
+    {
+      "id": "b88b",
+      "userName": "islom12",
+      "password": "123123",
+      "name": "salim",
+      "phoneNumber": "987654321",
+      "bio": "",
+      "image": ""
+    },
+    {
+      "id": "2c67",
+      "userName": "user11",
+      "password": "123456",
+      "name": "jh iu",
+      "phoneNumber": "987654321",
+      "bio": "",
+      "image": ""
+    }
+  ],
+  "doctors": [
+    {
+      "id": "1",
+      "userName": "admin",
+      "password": "123123",
+      "name": "Ислом Каримов",
+      "specialization": {
+        "ru": "Владелец",
+        "en": "Owner",
+        "tj": "Соҳиб"
+      },
+      "phoneNumber": "+992 987 65 43 21",
+      "role": "admin",
+      "bio": "не забалей",
+      "image": "https://img.freepik.com/free-photo/young-bearded-man-with-striped-shirt_273609-5677.jpg"
+    },
+    {
+      "id": "2",
+      "userName": "doctor1",
+      "password": "111111",
+      "name": "Saidov Karim",
+      "specialization": {
+        "ru": "Кардиолог",
+        "en": "Cardiologist",
+        "tj": "Кардиолог"
+      },
+      "specializationId": "2",
+      "experience": 5,
+      "bio": "Профессионал в своей области. Запись по удобному расписанию.",
+      "image": "https://images.unsplash.com/photo-1612363584451-cd060fb62018?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 40,
+      "role": "doctor"
+    },
+    {
+      "id": "3",
+      "userName": "doctor2",
+      "password": "222222",
+      "name": "Aliev Mehriddin",
+      "specialization": {
+        "ru": "Диетолог",
+        "en": "Nutritionist",
+        "tj": "Ғизошинос"
+      },
+      "specializationId": "10",
+      "experience": 10,
+      "bio": "",
+      "image": "https://images.unsplash.com/photo-1659353885824-1199aeeebfc6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 30,
+      "role": "doctor"
+    },
+    {
+      "id": "4",
+      "userName": "doctor3",
+      "password": "333333",
+      "name": "Husenov Salim",
+      "specialization": {
+        "ru": "Невролог",
+        "en": "Neurologist",
+        "tj": "Невропатолог"
+      },
+      "specializationId": "3",
+      "experience": 8,
+      "bio": "",
+      "image": "https://plus.unsplash.com/premium_photo-1723514536306-26fe5c4adeb7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 50,
+      "role": "doctor"
+    },
+    {
+      "id": "5",
+      "userName": "doctor4",
+      "password": "444444",
+      "name": "Гули",
+      "specialization": {
+        "ru": "Педиатр",
+        "en": "Pediatrician",
+        "tj": "Кӯдакшинос"
+      },
+      "specializationId": "4",
+      "experience": 6,
+      "bio": "",
+      "image": "https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 35,
+      "role": "doctor"
+    },
+    {
+      "id": "6",
+      "userName": "doctor5",
+      "password": "555555",
+      "name": "Мирзоев",
+      "specialization": {
+        "ru": "Стоматолог",
+        "en": "Dentist",
+        "tj": "Дандонпизишк"
+      },
+      "specializationId": "5",
+      "experience": 12,
+      "bio": "",
+      "image": "https://images.unsplash.com/photo-1623261794928-8d9d0646bda1?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 45,
+      "role": "doctor"
+    },
+    {
+      "id": "7",
+      "userName": "doctor6",
+      "password": "666666",
+      "name": "Зулайхо",
+      "specialization": {
+        "ru": "Гинеколог",
+        "en": "Gynecologist",
+        "tj": "Заноншинос"
+      },
+      "specializationId": "6",
+      "experience": 9,
+      "bio": "",
+      "image": "https://images.unsplash.com/photo-1736289173074-df6009da27c9?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 40,
+      "role": "doctor"
+    },
+    {
+      "id": "8",
+      "userName": "doctor7",
+      "password": "777777",
+      "name": "Омар",
+      "specialization": {
+        "ru": "Офтальмолог",
+        "en": "Ophthalmologist",
+        "tj": "Чашмпизишк"
+      },
+      "specializationId": "7",
+      "experience": 7,
+      "bio": "",
+      "image": "https://plus.unsplash.com/premium_photo-1661580632282-c56b1bfc0489?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 50,
+      "role": "doctor"
+    },
+    {
+      "id": "9",
+      "userName": "doctor8",
+      "password": "888888",
+      "name": "Шахноза",
+      "specialization": {
+        "ru": "Терапевт",
+        "en": "Therapist",
+        "tj": "Духтури умумӣ"
+      },
+      "specializationId": "1",
+      "experience": 4,
+      "bio": "",
+      "image": "https://images.unsplash.com/photo-1706958581603-dffa91fec580?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 30,
+      "role": "doctor"
+    },
+    {
+      "id": "10",
+      "userName": "doctor10",
+      "password": "101010",
+      "name": "Бобур",
+      "specialization": {
+        "ru": "Кардиолог",
+        "en": "Cardiologist",
+        "tj": "Кардиолог"
+      },
+      "specializationId": "2",
+      "experience": 11,
+      "bio": "",
+      "image": "https://images.unsplash.com/photo-1641723345378-a701b30b2d36?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 55,
+      "role": "doctor"
+    },
+    {
+      "name": "Бахтиёр",
+      "specialization": {
+        "ru": "Диетолог"
+      },
+      "experience": "6",
+      "price": 35,
+      "image": "https://images.unsplash.com/photo-1612363584451-cd060fb62018?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": "11"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "b6f4",
+      "doctorId": 2,
+      "patientId": "1a6f",
+      "patientName": "tom john",
+      "patientPhone": "992 948 77 33 99",
+      "date": "2025-09-03",
+      "time": "14:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "ac1f",
+      "doctorId": 2,
+      "patientId": "ba12",
+      "patientName": "Pirmatov Rahmatjon",
+      "patientPhone": "987654321",
+      "date": "2025-09-04",
+      "time": "18:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "053b",
+      "doctorId": 1,
+      "patientId": "ba12",
+      "patientName": "Pirmatov Rahmatjon",
+      "patientPhone": "987654321",
+      "date": "2025-09-05",
+      "time": "12:30",
+      "status": "cancelled"
+    },
+    {
+      "id": "4198",
+      "doctorId": 5,
+      "patientId": "ba12",
+      "patientName": "Pirmatov Rahmatjon",
+      "patientPhone": "987654321",
+      "date": "2025-09-04",
+      "time": "18:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "6799",
+      "doctorId": 1,
+      "patientId": "ba12",
+      "patientName": "Pirmatov Rahmatjon",
+      "patientPhone": "987654321",
+      "date": "2025-09-04",
+      "time": "18:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "7eac",
+      "doctorId": 5,
+      "patientId": "ba12",
+      "patientName": "Pirmatov Rahmatjon",
+      "patientPhone": "987654321",
+      "date": "2025-09-04",
+      "time": "19:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "d2c5",
+      "doctorId": 5,
+      "patientId": "ba12",
+      "patientName": "Pirmatov Rahmatjon",
+      "patientPhone": "987654321",
+      "date": "2025-09-05",
+      "time": "10:30",
+      "status": "cancelled"
+    },
+    {
+      "id": "cf89",
+      "doctorId": 3,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-14",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "2bec",
+      "doctorId": 1,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-14",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "79d8",
+      "doctorId": 4,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-14",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "dbd7",
+      "doctorId": 6,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-14",
+      "time": "15:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "7397",
+      "doctorId": 7,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-14",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "4330",
+      "doctorId": 9,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-14",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "a43e",
+      "doctorId": 2,
+      "patientId": "13",
+      "patientName": "Ислом",
+      "patientPhone": "987654321",
+      "date": "2025-09-16",
+      "time": "14:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "7218",
+      "doctorId": 1,
+      "patientId": "c940",
+      "patientName": "tom john",
+      "patientPhone": "987654321",
+      "date": "2025-09-16",
+      "time": "16:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "7a36",
+      "doctorId": 1,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-20",
+      "time": "08:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "78bf",
+      "doctorId": 3,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-05",
+      "time": "17:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "78bq",
+      "doctorId": 3,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-08",
+      "time": "17:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "78bw",
+      "doctorId": 3,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-01",
+      "time": "17:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "78be",
+      "doctorId": 3,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-21",
+      "time": "17:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "2e3b",
+      "doctorId": 1,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-11",
+      "time": "12:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "3ead",
+      "doctorId": 4,
+      "patientId": "2c67",
+      "patientName": "jh iu",
+      "patientPhone": "987654321",
+      "date": "2025-09-20",
+      "time": "10:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "140a",
+      "doctorId": 1,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-20",
+      "time": "14:30",
+      "status": "cancelled"
+    },
+    {
+      "id": "2761",
+      "doctorId": 2,
+      "patientId": "12",
+      "patientName": "Tom John",
+      "patientPhone": "992948773399",
+      "date": "2025-09-20",
+      "time": "14:00",
+      "status": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "c853",
+      "doctorId": 1,
+      "patientName": "tom john ",
+      "patientId": "1a6f",
+      "patientPhoneNumber": "992 948 77 33 99",
+      "rating": "3",
+      "comment": "созай 5"
+    },
+    {
+      "id": "6366",
+      "doctorId": 2,
+      "patientName": "Ислом Каримов",
+      "patientId": "1",
+      "patientPhoneNumber": "+992 987 65 43 21",
+      "rating": "5",
+      "comment": ""
+    },
+    {
+      "id": "8ded",
+      "doctorId": 2,
+      "patientName": "Ислом Каримов",
+      "patientId": "1",
+      "patientPhoneNumber": "+992 987 65 43 21",
+      "rating": "5",
+      "comment": "sd"
+    },
+    {
+      "id": "3f62",
+      "doctorId": 2,
+      "patientName": "Pirmatov Rahmatjon",
+      "patientId": "ba12",
+      "patientPhoneNumber": "987654321",
+      "rating": "5",
+      "comment": "Nice"
+    },
+    {
+      "id": "ddr3",
+      "doctorId": 9,
+      "patientName": "",
+      "patientId": null,
+      "patientPhoneNumber": "",
+      "rating": "5",
+      "comment": ""
+    },
+    {
+      "id": "3f63",
+      "doctorId": 2,
+      "patientName": "Pirmatov Rahmatjon",
+      "patientId": "ba12",
+      "patientPhoneNumber": "987654321",
+      "rating": "5",
+      "comment": "Nice"
+    },
+    {
+      "id": "dde3",
+      "doctorId": 9,
+      "patientName": "",
+      "patientId": null,
+      "patientPhoneNumber": "",
+      "rating": "5",
+      "comment": ""
+    },
+    {
+      "id": "a112",
+      "doctorId": 2,
+      "patientName": "tom john",
+      "patientId": "c940",
+      "patientPhoneNumber": "987654321",
+      "rating": "4",
+      "comment": "зур"
+    },
+    {
+      "id": "ff58",
+      "doctorId": 2,
+      "patientName": "Tom John",
+      "patientId": "12",
+      "patientPhoneNumber": "992948773399",
+      "rating": "5",
+      "comment": ""
+    },
+    {
+      "id": "0d2f",
+      "doctorId": 3,
+      "patientName": "Tom John",
+      "patientId": "12",
+      "patientPhoneNumber": "992948773399",
+      "rating": "5",
+      "comment": ""
+    }
+  ],
+  "schedules": [
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Monday",
+      "startTime": "08:00",
+      "endTime": "19:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "off": false,
+      "id": "11"
+    },
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "off": false,
+      "id": "12"
+    },
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "off": false,
+      "id": "13"
+    },
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Thursday",
+      "startTime": "10:00",
+      "endTime": "20:00",
+      "breakStart": "14:00",
+      "breakEnd": "15:00",
+      "off": false,
+      "id": "14"
+    },
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "15"
+    },
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Saturday",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": false,
+      "id": "16"
+    },
+    {
+      "doctorId": 1,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": false,
+      "id": "17"
+    },
+    {
+      "id": "18",
+      "doctorId": 2,
+      "dayOfWeek": "Monday",
+      "startTime": "09:00",
+      "endTime": "21:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "19",
+      "doctorId": 2,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "20",
+      "doctorId": 2,
+      "dayOfWeek": "Wednesday",
+      "startTime": "10:00",
+      "endTime": "19:00",
+      "breakStart": "13:30",
+      "breakEnd": "14:30"
+    },
+    {
+      "id": "21",
+      "doctorId": 2,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:30",
+      "endTime": "17:30",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "22",
+      "doctorId": 2,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30"
+    },
+    {
+      "id": "23",
+      "doctorId": 2,
+      "dayOfWeek": "Saturday",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "24",
+      "doctorId": 2,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Monday",
+      "startTime": "08:00",
+      "endTime": "18:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "off": false,
+      "id": "25"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "18:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "off": false,
+      "id": "26"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "27"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "off": false,
+      "id": "28"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "off": false,
+      "id": "29"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Saturday",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": false,
+      "id": "30"
+    },
+    {
+      "doctorId": 3,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": true,
+      "id": "31"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Monday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": true,
+      "id": "32"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": true,
+      "id": "33"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Wednesday",
+      "startTime": "10:00",
+      "endTime": "20:00",
+      "breakStart": "14:00",
+      "breakEnd": "15:00",
+      "off": true,
+      "id": "34"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": true,
+      "id": "35"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Friday",
+      "startTime": "08:30",
+      "endTime": "16:30",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "off": true,
+      "id": "36"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Saturday",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": true,
+      "id": "37"
+    },
+    {
+      "doctorId": 4,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": true,
+      "id": "38"
+    },
+    {
+      "id": "39",
+      "doctorId": 5,
+      "dayOfWeek": "Monday",
+      "startTime": "10:00",
+      "endTime": "20:00",
+      "breakStart": "14:00",
+      "breakEnd": "15:00"
+    },
+    {
+      "id": "40",
+      "doctorId": 5,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "41",
+      "doctorId": 5,
+      "dayOfWeek": "Wednesday",
+      "startTime": "10:00",
+      "endTime": "20:00",
+      "breakStart": "14:00",
+      "breakEnd": "15:00"
+    },
+    {
+      "id": "42",
+      "doctorId": 5,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00"
+    },
+    {
+      "id": "43",
+      "doctorId": 5,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30"
+    },
+    {
+      "id": "44",
+      "doctorId": 5,
+      "dayOfWeek": "Saturday",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "45",
+      "doctorId": 5,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "46",
+      "doctorId": 6,
+      "dayOfWeek": "Monday",
+      "startTime": "08:30",
+      "endTime": "18:30",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "47",
+      "doctorId": 6,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30"
+    },
+    {
+      "id": "48",
+      "doctorId": 6,
+      "dayOfWeek": "Wednesday",
+      "startTime": "08:30",
+      "endTime": "18:30",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "49",
+      "doctorId": 6,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00"
+    },
+    {
+      "id": "50",
+      "doctorId": 6,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00"
+    },
+    {
+      "id": "51",
+      "doctorId": 6,
+      "dayOfWeek": "Saturday",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "52",
+      "doctorId": 6,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "53",
+      "doctorId": 7,
+      "dayOfWeek": "Monday",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00"
+    },
+    {
+      "id": "54",
+      "doctorId": 7,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "55",
+      "doctorId": 7,
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30"
+    },
+    {
+      "id": "56",
+      "doctorId": 7,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00"
+    },
+    {
+      "id": "57",
+      "doctorId": 7,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00"
+    },
+    {
+      "id": "58",
+      "doctorId": 7,
+      "dayOfWeek": "Saturday",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "59",
+      "doctorId": 7,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "60",
+      "doctorId": 8,
+      "dayOfWeek": "Monday",
+      "startTime": "09:00",
+      "endTime": "21:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "61",
+      "doctorId": 8,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "62",
+      "doctorId": 8,
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00"
+    },
+    {
+      "id": "63",
+      "doctorId": 8,
+      "dayOfWeek": "Thursday",
+      "startTime": "10:00",
+      "endTime": "20:00",
+      "breakStart": "14:00",
+      "breakEnd": "15:00"
+    },
+    {
+      "id": "64",
+      "doctorId": 8,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30"
+    },
+    {
+      "id": "65",
+      "doctorId": 8,
+      "dayOfWeek": "Saturday",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "id": "66",
+      "doctorId": 8,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Monday",
+      "startTime": "08:00",
+      "endTime": "18:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "off": false,
+      "id": "67"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "off": false,
+      "id": "68"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "69"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "off": false,
+      "id": "70"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Friday",
+      "startTime": "08:00",
+      "endTime": "18:00",
+      "breakStart": "12:00",
+      "breakEnd": "13:00",
+      "off": false,
+      "id": "71"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Saturday",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": false,
+      "id": "72"
+    },
+    {
+      "doctorId": 9,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": true,
+      "id": "73"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Monday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": true,
+      "id": "74"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "75"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "76"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Thursday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "77"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Friday",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "breakStart": "12:30",
+      "breakEnd": "13:30",
+      "off": false,
+      "id": "78"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Saturday",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": false,
+      "id": "79"
+    },
+    {
+      "doctorId": 10,
+      "dayOfWeek": "Sunday",
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "breakStart": "00:00",
+      "breakEnd": "00:00",
+      "off": true,
+      "id": "80"
+    }
+  ],
+  "faq": [
+    {
+      "id": "1",
+      "question": {
+        "tj": "Чӣ тавр ба қабул навишта мешавад?",
+        "ru": "Как записаться на приём?",
+        "en": "How to make an appointment?"
+      },
+      "answer": {
+        "tj": "Духтур ва вақти муносибро интихоб кунед, сипас қайдро тасдиқ намоед.",
+        "ru": "Выберите врача и подходящее время, затем подтвердите запись.",
+        "en": "Choose a doctor and a suitable time, then confirm the appointment."
+      }
+    },
+    {
+      "id": "2",
+      "question": {
+        "tj": "Оё бекор кардани қайд мумкин аст?",
+        "ru": "Можно ли отменить запись?",
+        "en": "Can I cancel an appointment?"
+      },
+      "answer": {
+        "tj": "Ҳа, то 24 соат пеш аз оғози қабул.",
+        "ru": "Да, за 24 часа до начала приёма.",
+        "en": "Yes, up to 24 hours before the appointment."
+      }
+    },
+    {
+      "id": "3",
+      "question": {
+        "tj": "Оё шумо бе қайд қабул мекунед?",
+        "ru": "Принимаете ли вы без записи?",
+        "en": "Do you accept walk-ins?"
+      },
+      "answer": {
+        "tj": "Ҳа, аммо қабули бе нависанда фақат дар сурати дастрасии вақти озоди духтур имконпазир аст.",
+        "ru": "Да, но приём без записи возможен только при наличии свободного времени у врача.",
+        "en": "Yes, but walk-in appointments are only possible if the doctor has available time."
+      }
+    },
+    {
+      "id": "4",
+      "question": {
+        "tj": "Кадом равишҳои пардохтро шумо қабул мекунед?",
+        "ru": "Какие способы оплаты вы принимаете?",
+        "en": "What payment methods do you accept?"
+      },
+      "answer": {
+        "tj": "Мо пули нақд, кортҳои бонкӣ ва пардохти онлайнро қабул мекунем.",
+        "ru": "Мы принимаем наличные, банковские карты и онлайн-оплату.",
+        "en": "We accept cash, bank cards, and online payments."
+      }
+    },
+    {
+      "id": "5",
+      "question": {
+        "tj": "Оё натиҷаҳои таҳлилҳоро онлайн гирифтан мумкин аст?",
+        "ru": "Можно ли получить результаты анализов онлайн?",
+        "en": "Is it possible to get test results online?"
+      },
+      "answer": {
+        "tj": "Ҳа, натиҷаҳо дар ҳисоби шахсӣ дар сомона дастрасанд.",
+        "ru": "Да, результаты доступны в личном кабинете на сайте.",
+        "en": "Yes, the results are available in your personal account on the website."
+      }
+    },
+    {
+      "id": "6",
+      "question": {
+        "tj": "Оё барои мизоҷони доимӣ тахфифҳо мавҷуданд?",
+        "ru": "Есть ли скидки для постоянных клиентов?",
+        "en": "Are there discounts for regular customers?"
+      },
+      "answer": {
+        "tj": "Ҳа, мо барномаи вафодорӣ бо тахфифҳои ҷамъшаванда дорем.",
+        "ru": "Да, у нас действует программа лояльности с накопительными скидками.",
+        "en": "Yes, we have a loyalty program with cumulative discounts."
+      }
+    },
+    {
+      "id": "7",
+      "question": {
+        "tj": "Оё шумо дар рӯзҳои истироҳат кор мекунед?",
+        "ru": "Работаете ли вы в выходные?",
+        "en": "Do you work on weekends?"
+      },
+      "answer": {
+        "tj": "Ҳа, клиника ҳам дар шанбе ва ҳам дар якшанбе кушода аст.",
+        "ru": "Да, клиника открыта и в субботу, и в воскресенье.",
+        "en": "Yes, the clinic is open on both Saturday and Sunday."
+      }
+    },
+    {
+      "id": "8",
+      "question": {
+        "tj": "Оянд, имкон дорад, ки санаи қабулро тағйир диҳад?",
+        "ru": "Можно ли изменить дату приёма?",
+        "en": "Can I change the appointment date?"
+      },
+      "answer": {
+        "tj": "Ҳа, тавассути ҳисоби шахсӣ дар сомона ё тавассути телефон.",
+        "ru": "Да, через личный кабинет или по телефону.",
+        "en": "Yes, through your personal account on the website or by phone."
+      }
+    },
+    {
+      "id": "9",
+      "question": {
+        "tj": "Оё шумо ҷойҳои истгоҳи мошин доред?",
+        "ru": "Есть ли у вас парковка?",
+        "en": "Do you have parking?"
+      },
+      "answer": {
+        "tj": "Ҳа, ҷойҳои истгоҳи ройгон барои беморон.",
+        "ru": "Да, бесплатная парковка для пациентов.",
+        "en": "Yes, free parking for patients."
+      }
+    },
+    {
+      "id": "10",
+      "question": {
+        "tj": "Оё бозиро бе ҳузури калонсолон ба қабул овардан мумкин аст?",
+        "ru": "Можно ли привести ребёнка на приём без взрослых?",
+        "en": "Can a child come to an appointment without adults?"
+      },
+      "answer": {
+        "tj": "Не, кӯдак бояд бо волидайн ё сарпараст биёяд.",
+        "ru": "Нет, ребёнок должен приходить с родителем или опекуном.",
+        "en": "No, a child must be accompanied by a parent or guardian."
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": {
+        "tj": "Терапия",
+        "ru": "Терапия",
+        "en": "Therapy"
+      },
+      "description": {
+        "tj": "Ташхиси мукаммал ва табобати бемориҳои узвҳои дарунӣ.",
+        "ru": "Комплексная диагностика и лечение заболеваний внутренних органов.",
+        "en": "Comprehensive diagnosis and treatment of internal organ diseases."
+      },
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "id": "2",
+      "title": {
+        "tj": "Кардиология",
+        "ru": "Кардиология",
+        "en": "Cardiology"
+      },
+      "description": {
+        "tj": "Ташхис, табобат ва пешгирии бемориҳои системаи дилу раг.",
+        "ru": "Диагностика, лечение и профилактика заболеваний сердечно-сосудистой системы.",
+        "en": "Diagnosis, treatment and prevention of cardiovascular system diseases."
+      },
+      "image": "https://plus.unsplash.com/premium_photo-1722707492894-2839a324624e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "3",
+      "title": {
+        "tj": "Неврология",
+        "ru": "Неврология",
+        "en": "Neurology"
+      },
+      "description": {
+        "tj": "Табобати бемориҳои системаи асаб, дардҳои сар, харошиҳои хоб.",
+        "ru": "Лечение заболеваний нервной системы, головных болей, нарушений сна.",
+        "en": "Treatment of nervous system diseases, headaches, sleep disorders."
+      },
+      "image": "https://images.unsplash.com/photo-1566669419640-ae09e20a18d8?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "4",
+      "title": {
+        "tj": "Педиатрия",
+        "ru": "Педиатрия",
+        "en": "Pediatrics"
+      },
+      "description": {
+        "tj": "Ёрии тиббӣ ба кӯдакон: пешгирӣ, ташхис ва табобати бемориҳо.",
+        "ru": "Медицинская помощь детям: профилактика, диагностика и лечение заболеваний.",
+        "en": "Medical care for children: prevention, diagnosis and treatment of diseases."
+      },
+      "image": "https://media.istockphoto.com/id/514837026/photo/just-one-more-deep-breath-please.webp?a=1&b=1&s=612x612&w=0&k=20&c=b9tIJ83cqGGhN7zPFRz0rT-83SsdqNMIW8qBa1ifdUc="
+    },
+    {
+      "id": "5",
+      "title": {
+        "tj": "Стоматология",
+        "ru": "Стоматология",
+        "en": "Dentistry"
+      },
+      "description": {
+        "tj": "Табобати дандон ва ласса, протезгузорӣ ва пешгирии бемориҳои дандон.",
+        "ru": "Лечение зубов и десен, протезирование и профилактика стоматологических заболеваний.",
+        "en": "Treatment of teeth and gums, prosthetics and prevention of dental diseases."
+      },
+      "image": "https://images.unsplash.com/photo-1663151064065-cb334788f77d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "6",
+      "title": {
+        "tj": "Гинекология",
+        "ru": "Гинекология",
+        "en": "Gynecology"
+      },
+      "description": {
+        "tj": "Ташхис ва табобати бемориҳои занона, дастгирии ҳомилагӣ.",
+        "ru": "Диагностика и лечение женских заболеваний, сопровождение беременности.",
+        "en": "Diagnosis and treatment of female diseases, pregnancy care."
+      },
+      "image": "https://plus.unsplash.com/premium_photo-1661757209301-841e1fe196ec?q=80&w=1954&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "7",
+      "title": {
+        "tj": "Офтальмология",
+        "ru": "Офтальмология",
+        "en": "Ophthalmology"
+      },
+      "description": {
+        "tj": "Ташхис ва табобати бемориҳои чашм, интихоби айнак ва линзаҳои контактӣ.",
+        "ru": "Диагностика и лечение заболеваний глаз, подбор очков и контактных линз.",
+        "en": "Diagnosis and treatment of eye diseases, selection of glasses and contact lenses."
+      },
+      "image": "https://images.unsplash.com/photo-1625134673337-519d4d10b313?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "id": "8",
+      "title": {
+        "tj": "Дерматология",
+        "ru": "Дерматология",
+        "en": "Dermatology"
+      },
+      "description": {
+        "tj": "Табобати бемориҳои пӯст, аллергия ва мушкилоти дерматологӣ.",
+        "ru": "Лечение кожных заболеваний, аллергий и дерматологических проблем.",
+        "en": "Treatment of skin diseases, allergies and dermatological problems."
+      },
+      "image": "https://plus.unsplash.com/premium_photo-1681966907271-1e350ec3bb95?q=80&w=1193&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "9",
+      "title": {
+        "tj": "Оториноларингология",
+        "ru": "Оториноларингология",
+        "en": "Otorhinolaryngology"
+      },
+      "description": {
+        "tj": "Табобати гӯш, бинӣ ва гулӯ, пешгирии бемориҳои роҳҳои нафаскашӣ.",
+        "ru": "Лечение ушей, носа и горла, профилактика заболеваний дыхательных путей.",
+        "en": "Treatment of ears, nose and throat, prevention of respiratory tract diseases."
+      },
+      "image": "https://media.istockphoto.com/id/2170836563/photo/doctor-performs-tuning-fork-test-with-patient.jpg?s=1024x1024&w=is&k=20&c=aD7wnGEZbcbtFnbrnRDyHm90bsnwhmdzoDeuiyj5Bg4="
+    },
+    {
+      "id": "10",
+      "title": {
+        "tj": "Диетология",
+        "ru": "Диетология",
+        "en": "Dietology"
+      },
+      "description": {
+        "tj": "Хизматрасонии барои духтурони диетолог: маслихат дар бораи ғизо, ислоҳи рацион, пешгирии бемориҳо.",
+        "ru": "Услуги для докторов-диетологов: консультации по питанию, коррекция рациона, профилактика заболеваний.",
+        "en": "Services for nutritionists: nutrition consultations, diet correction, disease prevention."
+      },
+      "image": "https://images.unsplash.com/photo-1659353886508-63654e63eca4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  ],
+  "contact": {
+    "address": {
+      "tj": "Деҳоти, Душанбе, Тоҷикистон",
+      "ru": "Дехоти, Душанбе, Таджикистан",
+      "en": "Dekhoti, Dushanbe, Tajikistan"
+    },
+    "phones": [
+      "+992 923-45-67-22",
+      "+992 965-43-21-22"
+    ],
+    "email": "info@klinikabudzdorov.tj",
+    "schedule": {
+      "weekdays": "8:00 - 20:00",
+      "weekend": "9:00 - 18:00"
+    },
+    "socials": {
+      "vk": "#",
+      "telegram": "#",
+      "whatsapp": "#",
+      "instagram": "#"
+    }
+  }
+}
